@@ -232,7 +232,7 @@ main {
 <footer class="footer-login">
     © {{ date('Y') }}
     <strong>WMS</strong> |
-    Created by <strong>Rizky Ilahi</strong> |
+    Created by  <strong>Andri</strong> | <strong>Rizky</strong> |<strong>Surya</strong> |
     Version 1.0
 </footer>
 @endguest
